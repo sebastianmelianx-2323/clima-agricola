@@ -1,0 +1,45 @@
+:root {
+  --fondo: #f6f7f2;
+  --tarjeta: #ffffff;
+  --borde: #e3e6da;
+  --texto: #1c2618;
+  --suave: #66705f;
+  --verde: #3f7d2c;
+  --verde-oscuro: #2b5a1d;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Nunito Sans", system-ui, sans-serif; background: var(--fondo); color: var(--texto); line-height: 1.55; }
+a { color: var(--verde); }
+
+.contenedor { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+.cabecera { background: linear-gradient(135deg, var(--verde-oscuro), var(--verde)); color: #fff; padding: 44px 0 36px; margin-bottom: 28px; }
+.cabecera a { color: #d9f99d; }
+.etiqueta { font-weight: 800; letter-spacing: .04em; opacity: .9; }
+.cabecera h1 { font-size: clamp(1.8rem, 4.5vw, 2.6rem); font-weight: 800; margin: 4px 0 8px; }
+.bajada { max-width: 640px; opacity: .92; }
+.selector { display: inline-flex; flex-direction: column; gap: 6px; margin-top: 20px; font-weight: 600; font-size: .9rem; }
+.selector select { font: inherit; font-size: 1rem; padding: 10px 14px; border-radius: 10px; border: none; min-width: 260px; color: var(--texto); }
+
+main.contenedor { display: grid; gap: 20px; padding-bottom: 40px; }
+.estado { text-align: center; padding: 40px; color: var(--suave); }
+.estado.error { color: #b91c1c; }
+.estado button { font: inherit; margin-left: 8px; padding: 4px 12px; border-radius: 8px; border: 1px solid currentColor; background: none; color: inherit; cursor: pointer; }
+
+.resumen { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.resumen article { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 14px; padding: 16px 18px; }
+.resumen span { display: block; font-size: .85rem; color: var(--suave); }
+.resumen strong { font-size: 1.6rem; }
+
+.panel { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 14px; padding: 20px; }
+.panel h2 { font-size: 1.1rem; margin-bottom: 10px; }
+.recomendacion { border-left: 6px solid #3b82f6; }
+.recomendacion.alerta { border-left-color: #f59e0b; }
+.nota { color: var(--suave); font-size: .85rem; margin-top: 6px; }
+
+.dias { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+
+.metodologia ul { padding-left: 20px; display: grid; gap: 6px; }
+
+.pie { text-align: center; color: var(--suave); padding: 24px; font-size: .85rem; }
